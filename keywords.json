@@ -1,0 +1,56 @@
+{
+  "product": "SEO & GEO by Rookzo",
+  "scope": "Public discovery vocabulary; descriptive phrases, not search ranking guarantees. Data is limited to authorized shared Google Search Console properties and subscription. No affiliation with Google.",
+  "manifest_keywords": [
+    "SEO",
+    "GEO",
+    "Google Search Console",
+    "GSC",
+    "keyword research",
+    "AEO",
+    "organic search",
+    "content strategy",
+    "content mapping",
+    "keyword planner",
+    "SEO audit",
+    "technical SEO",
+    "on-page SEO",
+    "content refresh",
+    "internal linking",
+    "keyword cannibalization",
+    "CTR analysis",
+    "SEO reporting",
+    "search visibility",
+    "Rookzo"
+  ],
+  "primary_search_terms": [
+    "SEO",
+    "GEO",
+    "SEO & GEO",
+    "SEO by Rookzo",
+    "SEO toolkit for Claude"
+  ],
+  "related_workflows": [
+    "keyword research using Google Search Console",
+    "SEO keyword planner using site data",
+    "organic search opportunities",
+    "SEO content strategy",
+    "SEO content mapping",
+    "on-page SEO refresh",
+    "keyword cannibalization analysis",
+    "SEO CTR optimization",
+    "striking distance keywords",
+    "SEO content decay",
+    "search visibility reporting",
+    "AEO content briefs",
+    "generative engine optimization content strategy",
+    "SEO technical triage",
+    "internal linking plan",
+    "SEO action roadmap"
+  ],
+  "user_search_examples": [
+    "Find keywords where my site already has impressions and prioritize commercial landing pages.",
+    "Map Google Search Console queries to pages and identify possible cannibalization.",
+    "Build an evidence-based SEO and GEO action plan using shared site data."
+  ]
+}
