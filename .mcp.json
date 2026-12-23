@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rookzo-seo": {
+      "type": "http",
+      "url": "https://mcp.rookzo.com/SEO"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "seo-geo-by-rookzo",
+  "displayName": "SEO & GEO by Rookzo",
+  "version": "1.0.0",
+  "description": "SEO and GEO keyword research, content mapping, CTR and search visibility analysis from your shared Google Search Console properties. Includes 20 focused read-only SEO workflows for evidence-based organic growth.",
+  "author": {
+    "name": "Rookzo",
+    "email": "info@rookzo.com",
+    "url": "https://rookzo.com"
+  },
+  "homepage": "https://rookzo.com",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://mcp.rookzo.com/seo/docs",
+  "supportUrl": "https://mcp.rookzo.com/seo/docs",
+  "privacyPolicyUrl": "https://rookzo.com/privacy",
+  "termsOfServiceUrl": "https://rookzo.com/terms",
+  "keywords": [
+    "SEO",
+    "GEO",
+    "Google Search Console",
+    "GSC",
+    "keyword research",
+    "AEO",
+    "organic search",
+    "content strategy",
+    "content mapping",
+    "keyword planner",
+    "SEO audit",
+    "technical SEO",
+    "on-page SEO",
+    "content refresh",
+    "internal linking",
+    "keyword cannibalization",
+    "CTR analysis",
+    "SEO reporting",
+    "search visibility",
+    "Rookzo"
+  ],
+  "repository": "https://github.com/MetricRook/rookzo-seo-plugin"
+}
